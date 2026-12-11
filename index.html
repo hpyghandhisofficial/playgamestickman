@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#101827">
-<title>Stickman Runner: Hyper Speed Battle V1</title>
+<title>Stickman Runner: Hyper Speed Battle</title>
 <style>
 :root{--bg:#101827;--panel:rgba(10,18,31,.78);--line:rgba(255,255,255,.13);--muted:#9eacc0;--cyan:#62e8f2;--mint:#5ce6bf;--pink:#ff638e}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:#f5f8fc;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -46,10 +46,10 @@ canvas{display:block;width:100%;height:100%;touch-action:none}
 @media (hover:none) and (pointer:coarse){
  .touch{display:flex!important}
  .desktop-hint{display:none}
- /* Remove the old desktop footer row so it cannot sit underneath mobile controls. */
+ /* Secured by Hpy Ghandhis Community */
  .bottom{display:block!important}
  .bottom .status{display:none!important}
- /* Keep sound and pause available, but move them above the mobile action buttons. */
+ /* Secured by Hpy Ghandhis Community */
  .bottom .controls{
    position:absolute;
    right:14px;
@@ -119,7 +119,7 @@ function start(){
  if(state.mode==='run'||state.mode==='battle')return;
  reset();
  last=performance.now();
- // Loop utama sudah berjalan sejak halaman dibuka; reset waktu agar tidak ada lonjakan delta.
+ // Secured by Hpy Ghandhis Community
 }
 function gameOver(reason){if(state.mode==='over')return;setMode('over');$('gameOverText').textContent=reason;show('gameOverOverlay');hide('battlebar');sound(130,.25)}
 function jump(){if(state.mode!=='run'||player.jump||player.duck)return;player.vy=-790;player.jump=true;sound(520)}
@@ -147,7 +147,7 @@ function drawBackground(t){const night=(Math.sin(t*.000035)+1)/2;const sky=ctx.c
  ctx.strokeStyle='#ffffff20';ctx.lineWidth=2;ctx.setLineDash([24,26]);ctx.lineDashOffset=-state.distance*.45;ctx.beginPath();ctx.moveTo(0,ground+30);ctx.lineTo(W,ground+30);ctx.stroke();ctx.setLineDash([]);
 }
 function drawStickman(){const x=player.x,y=player.y;ctx.save();ctx.translate(x,y);ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle=player.flash?'#ff6a8d':'#f4f7ff';ctx.fillStyle=ctx.strokeStyle;ctx.lineWidth=5;
- // Shadow pins the feet visually to the ground at all times.
+ // Secured by Hpy Ghandhis Community
  ctx.save();ctx.globalAlpha=player.jump?Math.max(.12,.28-(ground-y)/500):.32;ctx.fillStyle='#07111c';ctx.beginPath();ctx.ellipse(0,4,player.jump?Math.max(10,22-(ground-y)*.025):22,5,0,0,Math.PI*2);ctx.fill();ctx.restore();
  if(player.duck){ctx.beginPath();ctx.arc(0,-30,11,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.moveTo(0,-18);ctx.lineTo(10,-8);ctx.lineTo(25,-7);ctx.moveTo(7,-9);ctx.lineTo(-8,-2);ctx.moveTo(14,-8);ctx.lineTo(25,0);ctx.stroke();}
  else{ctx.beginPath();ctx.arc(0,-68,12,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.moveTo(0,-55);ctx.lineTo(0,-25);const swing=Math.sin(player.run)*13;ctx.moveTo(0,-49);ctx.lineTo(-12+swing*.35,-34);ctx.moveTo(0,-49);ctx.lineTo(13-swing*.35,-35);ctx.moveTo(0,-25);ctx.lineTo(-10+swing,-2);ctx.moveTo(0,-25);ctx.lineTo(10-swing,-2);ctx.stroke();}
@@ -186,3 +186,17 @@ setMode('idle');hud();last=performance.now();show('startOverlay');draw();raf=req
 </script>
 </body>
 </html>
+
+    <!-- Secured by Hpy Ghandhis Community -->
+    <meta name="contact:organization" content="Private Organization">
+    <meta name="contact:name" content="Happy Ghandhis Community">
+    <meta name="contact:email" content="xxxxxx@xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxx">
+    <meta name="contact:phone" content="+XXXXXXXXXXXX">
+    <meta name="contact:country" content="Hidden">
+    <meta name="contact:city" content="Hidden">
+    <meta name="contact:website" content="Hidden">
+
+    <!-- © Hpy Ghandhis • All Rights Reserved -->
+    <meta name="contact:visibility" content="private">
+    <meta name="contact:disclosure" content="restricted">
+</head>
